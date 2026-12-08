@@ -86,6 +86,7 @@ For smaller services, keep the same separation of concerns even if the folders a
 - Use AsNoTracking for read-only queries where appropriate.
 - Watch for N+1 queries.
 - Avoid unbounded queries.
+- As EF Core already implements Unit of Work and Repository patterns, avoid creating additional abstractions unless there is a clear need for them like supporting multiple data sources or complex business rules that require a custom repository implementation.
 
 ## Security
 
